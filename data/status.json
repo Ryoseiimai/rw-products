@@ -1,7 +1,7 @@
 {
-  "status": "WAITING",
-  "exec_24h": 0,
-  "done_total": 365,
-  "attempts_total": 2685,
-  "updated": "2027-01-02T16:57:12.636481+09:00"
+  "status": "RUNNING",
+  "exec_24h": 8,
+  "done_total": 367,
+  "attempts_total": 2693,
+  "updated": "2027-01-02T17:57:14.504316+09:00"
 }
